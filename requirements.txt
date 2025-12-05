@@ -1,0 +1,9 @@
+# PyPortScanner Dependencies
+# Most functionality uses Python standard library
+
+# For colorful terminal output
+colorama>=0.4.6
+
+# For development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
